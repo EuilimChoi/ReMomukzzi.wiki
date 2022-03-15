@@ -5,7 +5,7 @@
 * [TeamRule](https://github.com/codestates/im36project08/wiki/Team-Rule)
 
 #### 기획
-* [Requirements]()
+* [Requirements](https://github.com/codestates/Momukzzi/wiki/Requirements)
 * [DB schema]()
 * [Wireframe]()
 * [Final App View]()
