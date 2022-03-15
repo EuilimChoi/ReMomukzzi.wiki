@@ -1,7 +1,7 @@
 #### [홈](https://github.com/codestates/im36project08/wiki)
 
 #### 팀
-* [Worklog]()
+* [Worklog](https://github.com/codestates/Momukzzi/wiki/Worklog)
 * [TeamRule](https://github.com/codestates/im36project08/wiki/Team-Rule)
 
 #### 기획
