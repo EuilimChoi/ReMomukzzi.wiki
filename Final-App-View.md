@@ -8,6 +8,8 @@
 
 </details>
 
+
+
 <details>
 <summary> <h3>2. 메인 페이지</h3> </summary>
 
@@ -51,6 +53,6 @@
 <details>
 <summary> <h3>7. 지역별 추천 맛집 페이지</h3> </summary>
 
-![favorite](https://velog.velcdn.com/images/ghwnd6448/post/2c1408e1-8d4d-4d0f-97fd-762c8b6fe9a5/image.gif)
+![지역별 추천 맛집](https://user-images.githubusercontent.com/13508988/162668496-93332a84-5bab-4d0e-abb8-a0529986c730.gif)
 
 </details>
