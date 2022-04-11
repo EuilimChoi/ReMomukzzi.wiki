@@ -53,6 +53,6 @@
 <details>
 <summary> <h3>7. 지역별 추천 맛집 페이지</h3> </summary>
 
-![지역별 추천 맛집](https://user-images.githubusercontent.com/13508988/162668496-93332a84-5bab-4d0e-abb8-a0529986c730.gif)
+![지역별 추천 맛집](https://user-images.githubusercontent.com/13508988/162668773-f91bda26-3a4d-4b5b-8e87-fcfb79f27e3d.gif)
 
 </details>
