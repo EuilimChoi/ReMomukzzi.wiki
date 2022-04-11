@@ -47,3 +47,10 @@
 
 
 </details>
+
+<details>
+<summary> <h3>7. 지역별 추천 맛집 페이지</h3> </summary>
+
+![favorite](https://velog.velcdn.com/images/ghwnd6448/post/2c1408e1-8d4d-4d0f-97fd-762c8b6fe9a5/image.gif)
+
+</details>
