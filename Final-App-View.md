@@ -19,7 +19,7 @@
 <details>
 <summary> <h3>3. 음식점 상세페이지</h3> </summary>
 
-
+![shopdetail](https://user-images.githubusercontent.com/30408952/162654109-2cdeed67-9f77-400a-be6a-ac7decb55590.gif)
 
 
 </details>
@@ -27,6 +27,7 @@
 <details>
 <summary> <h3>4. 리뷰 작성 페이지</h3> </summary>
 
+![createreview](https://user-images.githubusercontent.com/30408952/162654284-001e47dd-e0cb-47bf-8f94-89c23131a71e.gif)
 
 
 </details>
@@ -34,6 +35,7 @@
 <details>
 <summary> <h3>5. 마이페이지</h3> </summary>
 
+![mypage](https://user-images.githubusercontent.com/30408952/162654498-427ea53e-99ef-44f0-8b5d-590bea4037a6.gif)
 
 
 </details>
@@ -41,6 +43,7 @@
 <details>
 <summary> <h3>6. 즐겨찾기 모달</h3> </summary>
 
+![favorite](https://user-images.githubusercontent.com/30408952/162655102-ba513b4b-efa6-43e3-a782-a797581f5917.gif)
 
 
 </details>
