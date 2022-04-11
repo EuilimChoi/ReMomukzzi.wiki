@@ -9,7 +9,8 @@
 
 
 # STACK
-![프로젝트 '뭐먹지' 아키텍쳐 (7)](https://user-images.githubusercontent.com/81045794/158719016-f4ebd478-1e56-4f32-b018-717cc807cfa5.png)
+<!--![프로젝트 '뭐먹지' 아키텍쳐 (7)](https://user-images.githubusercontent.com/81045794/158719016-f4ebd478-1e56-4f32-b018-717cc807cfa5.png)-->
+![프로젝트 '뭐먹지' 아키텍쳐 (8)](https://user-images.githubusercontent.com/81045794/162653712-bfa7bbc8-6a52-4038-b9ea-ce39d1435620.png)
 
 # CONTRIBUTOR
 | 역할 | 이름   | 포지션    | Github                                    |
