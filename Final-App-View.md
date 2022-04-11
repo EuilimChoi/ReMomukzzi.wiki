@@ -3,7 +3,8 @@
 <details>
 <summary> <h3>1. 첫 추천 페이지</h3> </summary>
 
-![첫추천페이지]
+![intromain](https://user-images.githubusercontent.com/30408952/162652137-d1da7aad-6338-4065-893a-94eb0c6b0d06.gif)
+
 
 </details>
 
