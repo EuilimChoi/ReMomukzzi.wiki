@@ -33,11 +33,13 @@
 
 - [깃헙주소](https://github.com/rkdghwnd)
 - Position: Front-End
-- Stack : `html`,`css`,`javascript`,`nodejs`, `express`, `squelize`,`mysql`,`axios`,`react`,`jwt`, `aws`,
+- Stack : `html`,`css`,`javascript`,`nodejs`, `express`, `sequelize`,`axios`,`react`
 - Contributions
-  - basic
-    
-  - front
+  - 회원가입 기능
+  - Geolocation과 Kakao API를 이용한 인근 음식점 추천 기능
+  - 음식점 즐겨찾기 기능(최근 본 맛집, 가고싶다)
+  - 지역 별 맛집 페이지
+  - 메인 페이지  
    
 </div>
 </details>
